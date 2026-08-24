@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#79cfd0">
+  <title>Nicole's World - City Life</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div id="game"></div>
+
+  <div id="topbar">
+    <div>
+      <div class="brand">🏙️ NICOLE'S WORLD</div>
+      <div class="subtitle">walk • explore • meet people • find little things</div>
+    </div>
+    <div class="counter">❤️ <span id="heartCount">0</span>/<span id="heartTotal">20</span></div>
+  </div>
+
+  <div id="message"></div>
+
+  <div id="dialogue" class="hidden">
+    <div class="dialogue-card">
+      <div id="speaker">Someone</div>
+      <div id="dialogueText">Hey!</div>
+      <button id="closeDialogue">okay</button>
+    </div>
+  </div>
+
+  <div id="touchHint">Swipe anywhere to look around</div>
+
+  <div id="joystick">
+    <div id="joyBase"></div>
+    <div id="joyKnob"></div>
+  </div>
+  <button id="jump">↑</button>
+  <button id="talk" class="action hidden">💬</button>
+
+  <div id="desktopHelp">
+    WASD / arrows: move · mouse/touch drag: look · E: talk · Space: jump
+  </div>
+
+  <div id="loading">
+    <div class="loading-box">
+      <div class="loading-title">NICOLE'S WORLD</div>
+      <div class="loading-sub">building a living city...</div>
+      <div class="bar"><div id="barFill"></div></div>
+      <div id="loadText">creating streets</div>
+    </div>
+  </div>
+
+  <div id="start">
+    <div class="start-card">
+      <div class="start-title">NICOLE'S WORLD</div>
+      <p>A colorful little city that keeps going.</p>
+      <p class="small">Walk through neighborhoods, cross the river, meet people, watch traffic, chase dogs, spot cats and collect hearts.</p>
+      <button id="startButton">ENTER THE CITY</button>
+      <div class="credits">made by Sheldon, for Nicole 💌</div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/game.js"></script>
+</body>
+</html>
